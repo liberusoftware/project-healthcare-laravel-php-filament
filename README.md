@@ -1,4 +1,4 @@
-# project-healthcare-laravel-filament
+# project-healthcare-laravel-php-filament
 
 Liberu Health — Laravel + Filament 5 + Livewire 4 clinical administration and operations host (starting with Liberu Clinical).
 
@@ -36,7 +36,7 @@ Liberu Health — Laravel + Filament 5 + Livewire 4 clinical administration and 
 
 | Technology | Repository | Role |
 | --- | --- | --- |
-| Laravel Filament | [`project-healthcare-laravel-filament`](https://github.com/liberusoftware/project-healthcare-laravel-filament) | Laravel + Filament 5 + Livewire 4 clinical administration and operations host (starting with Liberu Clinical). |
+| Laravel Filament | [`project-healthcare-laravel-php-filament`](https://github.com/liberusoftware/project-healthcare-laravel-php-filament) | Laravel + Filament 5 + Livewire 4 clinical administration and operations host (starting with Liberu Clinical). |
 | Laravel Api | [`project-healthcare-laravel-api`](https://github.com/liberusoftware/project-healthcare-laravel-api) | Laravel 13 + PHP 8.5 shared OpenAPI 3.1 / FHIR R4 API backend for Liberu Health clients. |
 | Laravel Inertia React | [`project-healthcare-laravel-inertia-react`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-react) | Laravel + Inertia 3 + React 19.2 clinician and operations workspace. |
 | Laravel Inertia Vue | [`project-healthcare-laravel-inertia-vue`](https://github.com/liberusoftware/project-healthcare-laravel-inertia-vue) | Laravel + Inertia 3 + Vue 3 clinician and operations workspace. |
